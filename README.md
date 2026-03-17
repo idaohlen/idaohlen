@@ -3,7 +3,7 @@ I am a junior web developer specializing in **frontend** and **UI/UX**. I am cur
 
 I have a background in **illustration and graphic design** and have been playing around with building websites since the 00's.
 
-[View my portfolio here](https://idaohlen-portfolio.netlify.app), or check out the [repo to see how I built it](https://github.com/idaohlen/portfolio).
+Check out my portfolio here: [starlitepixels.com](https://starlitepixels.com) (built with Vue and PHP)
 
 **❤️ webdev, drawing, writing, games, comics, dogs**
 
